@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="The trip of a picture: you paste it, the hub stores it, everyone's chat shows it">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a93a6"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="298" rx="18" fill="#141821" stroke="#2a3140"/>
+  <g font-size="13">
+    <circle cx="70" cy="70" r="22" fill="#4f7cff"/><text x="70" y="75" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+    <text x="104" y="64" fill="#ffffff" font-weight="700">You press Ctrl+V in chat</text>
+    <text x="104" y="84" fill="#b9c4dd">WaveChat shrinks the picture and shows you a preview</text>
+    <circle cx="70" cy="150" r="22" fill="#f0a83c"/><text x="70" y="155" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+    <text x="104" y="144" fill="#ffffff" font-weight="700">It goes to the hub, not to the Minecraft server</text>
+    <text x="104" y="164" fill="#b9c4dd">the hub keeps it and hands back a short name: [img:a1b2c3:800x450]</text>
+    <circle cx="70" cy="230" r="22" fill="#3fbf6f"/><text x="70" y="235" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+    <text x="104" y="224" fill="#ffffff" font-weight="700">Only that short name travels through chat</text>
+    <text x="104" y="244" fill="#b9c4dd">everyone with WaveChat sees the picture; without it, they see the text</text>
+  </g>
+  <line x1="70" y1="96" x2="70" y2="122" stroke="#8a93a6" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="70" y1="176" x2="70" y2="202" stroke="#8a93a6" stroke-width="2" marker-end="url(#b)"/>
+  <rect x="560" y="196" width="170" height="64" rx="10" fill="#1d222d" stroke="#2a3140"/>
+  <text x="575" y="221" fill="#8fe0ae" font-size="12" font-family="ui-monospace,Menlo,monospace">&lt;Steve&gt; look</text>
+  <rect x="575" y="230" width="90" height="22" rx="3" fill="#4f7cff" opacity=".55"/>
+  <text x="620" y="245" fill="#fff" font-size="11" text-anchor="middle">picture</text>
+</svg>

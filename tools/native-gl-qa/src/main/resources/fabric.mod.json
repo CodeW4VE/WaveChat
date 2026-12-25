@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "nativeglqa",
+  "version": "1.0.0-qa.20261016",
+  "name": "Disposable WaveChat graphics check",
+  "environment": "client",
+  "entrypoints": {"client": ["qa.w4ve.NativeGlCheck"]},
+  "depends": {"minecraft": "1.21", "java": ">=21", "fabric-api": "*", "wavechat": "*"},
+  "license": "MIT"
+}

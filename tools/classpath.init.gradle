@@ -1,0 +1,7 @@
+allprojects {
+ afterEvaluate {
+  if (sourceSets.findByName('client') != null) {
+   tasks.register('wavechatClientClasspath') { doLast { println('CLIENT_CP=' + sourceSets.client.runtimeClasspath.asPath) } }
+  }
+ }
+}

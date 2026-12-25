@@ -1,0 +1,17 @@
+plugins { id 'net.fabricmc.fabric-loom-remap' version '1.17.21' }
+version = '1.0.0-qa.20261022'
+group = 'qa.w4ve'
+base { archivesName = 'wavechat-normal-chat-qa' }
+loom {
+    splitEnvironmentSourceSets()
+    mods { normalchatqa { sourceSet sourceSets.main; sourceSet sourceSets.client } }
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.19.3'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.102.0+1.21'
+    modImplementation files(project.property('wavechat_jar'))
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+java { sourceCompatibility = JavaVersion.VERSION_21; targetCompatibility = JavaVersion.VERSION_21 }

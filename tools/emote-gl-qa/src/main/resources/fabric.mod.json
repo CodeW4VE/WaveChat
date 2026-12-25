@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "emoteglqa",
+  "version": "1.0.0-qa.20261022",
+  "name": "Disposable live emote graphics check",
+  "environment": "client",
+  "entrypoints": {"client": ["qa.w4ve.EmoteGlCheck"]},
+  "mixins": ["emote-qa.mixins.json"],
+  "depends": {"minecraft": "1.21", "java": ">=21", "fabric-api": "*", "wavechat": "*"},
+  "license": "MIT"
+}

@@ -1,0 +1,43 @@
+{
+	"required": true,
+	"package": "xyz.w4ve.wavemotes.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ChatComponentAccessor",
+		"ChatComponentMixin",
+		"ServerSwitchChatMixin",
+		"ChatScreenMixin",
+		"NativeChatScreenMixin",
+		"NativeLineMixin",
+		"InventoryScreenMixin",
+		"CommandSuggestionsMixin",
+		"SuggestionsListMixin",
+		"EditBoxMixin",
+		"GuiGraphicsInvoker",
+		"PackRepositoryMixin",
+		"LiveEmoteFontMixin",
+		"ReadableEmotePacketMixin",
+		"CommunityEmoteChatMixin",
+		"LiveGlyphStitcherAccessor",
+		"SignEditScreenMixin",
+		"BookEditScreenMixin",
+		"ScreenLinkMixin",
+		"ScreenshotMixin",
+		"PauseScreenMixin",
+		"BitmapProviderAccessor",
+		"BitmapDefinitionMixin",
+		"BitmapGlyphMixin",
+		"BitmapGlyphUploadMixin",
+		"FontTextureMixin",
+		"GameRendererMixin",
+		"AbstractWidgetMixin",
+		"MmmChatSenderMixin",
+		"SignTextMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

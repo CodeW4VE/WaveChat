@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "wavechat",
+	"version": "${version}",
+	"name": "WaveChat",
+	"description": "A better Minecraft chat: images and animated GIFs render inline, plus the :emote: picker with a built-in emote pack (no resource pack needed) and optional Discord native emojis. Single jar, no extra dependencies.",
+	"authors": [
+		"tvtvirus"
+	],
+	"contact": {
+		"homepage": "https://w4ve.xyz/",
+		"sources": "https://github.com/CodeW4VE/WaveChat"
+	},
+	"license": "MIT",
+	"icon": "assets/wavechat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"xyz.w4ve.wavemotes.WaveMotes"
+		],
+		"client": [
+			"xyz.w4ve.wavemotes.client.WaveMotesClient",
+			"xyz.w4ve.wavemotes.client.hub.NativeIdentity"
+		],
+		"modmenu": [
+			"xyz.w4ve.wavemotes.client.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"wavechat.server.mixins.json",
+		{
+			"config": "wavechat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "${minecraft_range}",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

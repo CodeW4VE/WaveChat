@@ -1,0 +1,9 @@
+allprojects {
+	tasks.register("printClientClasspath") {
+		doLast {
+			if (project.sourceSets.findByName("client") != null) {
+				println "CLIENT_CP=" + project.sourceSets.client.runtimeClasspath.asPath
+			}
+		}
+	}
+}

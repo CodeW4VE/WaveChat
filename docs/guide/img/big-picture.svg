@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="WaveChat: your game talks to the Minecraft server and to the hub; the hub can talk to Discord">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a93a6"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="358" rx="18" fill="#141821" stroke="#2a3140"/>
+  <!-- player -->
+  <rect x="30" y="40" width="220" height="120" rx="14" fill="#1f2a44" stroke="#4f7cff"/>
+  <text x="140" y="74" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">Your game</text>
+  <text x="140" y="98" fill="#b9c4dd" font-size="13" text-anchor="middle">Minecraft + WaveChat mod</text>
+  <text x="140" y="124" fill="#8fb0ff" font-size="12" text-anchor="middle">emote picker, pictures,</text>
+  <text x="140" y="141" fill="#8fb0ff" font-size="12" text-anchor="middle">music, messages</text>
+  <!-- mc server -->
+  <rect x="510" y="40" width="220" height="120" rx="14" fill="#1f3326" stroke="#3fbf6f"/>
+  <text x="620" y="74" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">Minecraft server</text>
+  <text x="620" y="98" fill="#b9dcc6" font-size="13" text-anchor="middle">where you play</text>
+  <text x="620" y="124" fill="#8fe0ae" font-size="12" text-anchor="middle">optional: same jar in mods/</text>
+  <text x="620" y="141" fill="#8fe0ae" font-size="12" text-anchor="middle">says where the hub is</text>
+  <!-- hub -->
+  <rect x="270" y="215" width="220" height="110" rx="14" fill="#3a2a14" stroke="#f0a83c"/>
+  <text x="380" y="249" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">The hub</text>
+  <text x="380" y="272" fill="#e8d2ad" font-size="13" text-anchor="middle">a small web service</text>
+  <text x="380" y="296" fill="#ffc979" font-size="12" text-anchor="middle">stores pictures and messages,</text>
+  <text x="380" y="313" fill="#ffc979" font-size="12" text-anchor="middle">emotes, who listens to what</text>
+  <!-- discord -->
+  <rect x="560" y="230" width="170" height="80" rx="14" fill="#2b2547" stroke="#8c7cf0" stroke-dasharray="6 4"/>
+  <text x="645" y="263" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Discord</text>
+  <text x="645" y="286" fill="#cfc7ff" font-size="12" text-anchor="middle">optional bridge</text>
+  <!-- arrows -->
+  <line x1="256" y1="90" x2="504" y2="90" stroke="#8a93a6" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="380" y="80" fill="#c7cede" font-size="12" text-anchor="middle">normal chat, the game itself</text>
+  <line x1="170" y1="166" x2="300" y2="212" stroke="#8a93a6" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="150" y="205" fill="#c7cede" font-size="12" text-anchor="middle">HTTPS: images, DMs,</text>
+  <text x="150" y="221" fill="#c7cede" font-size="12" text-anchor="middle">music, emotes</text>
+  <line x1="496" y1="270" x2="554" y2="270" stroke="#8a93a6" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="600" y1="166" x2="460" y2="212" stroke="#8a93a6" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#a)"/>
+  <text x="590" y="205" fill="#c7cede" font-size="12" text-anchor="start">"my hub is here"</text>
+</svg>

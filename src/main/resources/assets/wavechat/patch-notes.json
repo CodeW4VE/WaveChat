@@ -1,0 +1,29 @@
+{
+  "version": "5.1.0",
+  "en": [
+    "Emotes come from the server you play on, from its own Discord. The jar carries none of its own any more.",
+    "Chat survives /server: moving between the servers of a network no longer wipes it. Settings › Chat › Keep chat on /server if you prefer the old way.",
+    "Delete screenshots from the game: in Pictures and on the pause menu shelf, click the bin twice. In the gallery, Ctrl or Shift+click picks several.",
+    "Server album: the A button on a screenshot adds it to an album the whole server shares. Pictures › Server album shows everyone's.",
+    "Updating cleans up after itself: the old WaveChat jar is deleted instead of staying in mods/ as .jar.disabled, and the copies earlier updates left are swept once.",
+    "Music: when YouTube refuses a song (\"403 Forbidden\", it does that at random) WaveChat fetches it a second way and it just plays. If that fails too, another player who agreed to help fetches it. Your computer only helps others if you say yes.",
+    "Community servers: chat looks like WaveChat again, with faces, replies, reactions, Discord pictures, team colours and emotes.",
+    "WaveChat follows your game's language: English, or Spanish if your game is in Spanish.",
+    "Discord spoilers, text or picture, arrive covered on community servers: click to see them.",
+    "Safer updates: they only come from WaveChat's own address, never from the server you play on.",
+    "Server owners: when community chat cannot start, ops are told in chat why, with the fix."
+  ],
+  "es": [
+    "Los emotes vienen del server donde juegas, de su propio Discord. El jar ya no trae ninguno.",
+    "El chat sobrevive a /server: moverte entre los servers de una red ya no lo borra. Ajustes › Chat › Conservar chat en /server si prefieres lo de antes.",
+    "Borra capturas desde el juego: en Capturas y en la repisa del menú de pausa, haz clic dos veces en la papelera. En la galería, Ctrl o Shift+clic elige varias.",
+    "Álbum del server: el botón A de una captura la suma a un álbum que comparte todo el server. Capturas › Álbum del server muestra las de todos.",
+    "Actualizar limpia lo suyo: el jar viejo de WaveChat se borra en vez de quedarse en mods/ como .jar.disabled, y las copias que dejaron las actualizaciones anteriores se barren una vez.",
+    "Música: cuando YouTube rechaza una canción (\"403 Forbidden\", lo hace a ratos) WaveChat la baja por otra vía y suena igual. Si tampoco funciona, la baja otro jugador que aceptó ayudar. Tu computadora solo ayuda a otros si dices que sí.",
+    "Servers de comunidad: el chat vuelve a verse como WaveChat, con caras, respuestas, reacciones, fotos de Discord, colores de team y emotes.",
+    "WaveChat sigue el idioma de tu juego: inglés, o español si tu juego está en español.",
+    "Los spoilers de Discord, texto o foto, llegan tapados en servers de comunidad: clic para verlos.",
+    "Actualizaciones más seguras: solo salen de la dirección de WaveChat, nunca del server donde juegas.",
+    "Dueños de server: cuando el chat de comunidad no puede arrancar, los ops ven en el chat por qué y cómo arreglarlo."
+  ]
+}
