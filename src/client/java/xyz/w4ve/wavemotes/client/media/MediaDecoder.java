@@ -7,6 +7,7 @@ import org.lwjgl.stb.STBImage;
 import org.lwjgl.system.MemoryStack;
 import org.lwjgl.system.MemoryUtil;
 
+import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.IntBuffer;
@@ -44,7 +45,7 @@ public final class MediaDecoder {
 			throw new IOException("empty or truncated file");
 		}
 		if (isGif(data)) {
-			return decodeGif(data, maxDim, maxFrames, maxMegapixels);
+			return decodeGif(dropStrayZeros(data), maxDim, maxFrames, maxMegapixels);
 		}
 		return decodeStill(data,maxDim,maxMegapixels);
 	}
@@ -98,6 +99,65 @@ public final class MediaDecoder {
 	}
 
 	// --------------------------------------------------------------------- GIF
+
+	/**
+	 * Removes stray zero bytes between the blocks of a GIF. Browsers skip them, but
+	 * STB rejects the whole file as "Corrupt GIF" (Pillow, which the
+	 * bridge converts with, can leave one right after the palette). Anything else odd is left as it came, for STB
+	 * to judge.
+	 */
+	static byte[] dropStrayZeros(byte[] d) {
+		if (d.length < 14) {
+			return d;
+		}
+		ByteArrayOutputStream out = new ByteArrayOutputStream(d.length);
+		boolean dropped = false;
+		try {
+			int i = 13 + paletteBytes(d[10]);
+			out.write(d, 0, i);
+			while (i < d.length) {
+				int kind = d[i] & 0xFF;
+				if (kind == 0x00) {
+					dropped = true;
+					i++;
+					continue;
+				}
+				if (kind == 0x3B) {
+					break;
+				}
+				int next;
+				if (kind == 0x21) {
+					next = skipSubBlocks(d, i + 2);
+				} else if (kind == 0x2C) {
+					next = skipSubBlocks(d, i + 11 + paletteBytes(d[i + 9]));
+				} else {
+					return d;
+				}
+				out.write(d, i, next - i);
+				i = next;
+			}
+		} catch (IndexOutOfBoundsException truncated) {
+			return d;
+		}
+		if (!dropped) {
+			return d;
+		}
+		out.write(0x3B);
+		return out.toByteArray();
+	}
+
+	/** Size of the colour table a GIF flags byte announces; 0 if there is none. */
+	private static int paletteBytes(byte flags) {
+		return (flags & 0x80) != 0 ? 3 * (2 << (flags & 7)) : 0;
+	}
+
+	/** Index right after the chain of sub-blocks that starts at {@code i}. */
+	private static int skipSubBlocks(byte[] d, int i) {
+		while (d[i] != 0) {
+			i += (d[i] & 0xFF) + 1;
+		}
+		return i + 1;
+	}
 
 	private static DecodedMedia decodeGif(byte[] data, int maxDim, int maxFrames, double maxMegapixels)
 			throws IOException {

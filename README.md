@@ -34,7 +34,7 @@ A client mod that adds emotes, pictures, replies, private messages and shared mu
 
 ## Installation
 
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21 to 1.21.11.
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21, 1.21.1, 1.21.4, 1.21.6 to 1.21.8, 1.21.10 or 1.21.11.
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) and the WaveChat jar
    for your version in `.minecraft/mods`.
 3. Start the game and type `/wc`.

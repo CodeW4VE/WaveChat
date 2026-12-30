@@ -45,6 +45,17 @@ public class DecoderCheck {
 		}
 		g.close();
 
+		System.out.println("== El mismo GIF con un cero suelto tras la paleta (Pillow) ==");
+		int cut = 13 + ((gif[10] & 0x80) != 0 ? 3 * (2 << (gif[10] & 7)) : 0);
+		byte[] stray = new byte[gif.length + 1];
+		System.arraycopy(gif, 0, stray, 0, cut);
+		System.arraycopy(gif, cut, stray, cut + 1, gif.length - cut);
+		DecodedMedia z = MediaDecoder.decode(stray, 1024, 120, 64.0);
+		check("frameCount", z.frameCount(), 3);
+		check("delays", Arrays.toString(z.delaysMs()), "[100, 200, 300]");
+		check("cuadro 0 centro", rgba(z.atlas().getPixelRGBA(4, 3)), want[0]);
+		z.close();
+
 		System.out.println("== PNG estatico 10x4 azul-cielo opaco ==");
 		DecodedMedia p = MediaDecoder.decode(Files.readAllBytes(Path.of(args[1])), 1024, 120, 64.0);
 		check("frameCount", p.frameCount(), 1);

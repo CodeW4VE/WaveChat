@@ -2,13 +2,6 @@
 
 This page is for server owners. If you only play, you can skip it.
 
-> **Status, December 2026:** the hub is packaged as a W4VE piece
-> (`wavechat-server`) and runs MineWave every day, but the package is not
-> published in the catalog yet. Until it is, `w4ve install wavechat-server`
-> answers "nothing to download yet". This page describes the setup as it will
-> work, so you know what to expect. Ask on the
-> [MineWave Discord](https://discord.gg/keyy8As) if you want to try it early.
-
 ## Do you even need a hub?
 
 | You want | You need |
@@ -16,7 +9,7 @@ This page is for server owners. If you only play, you can skip it.
 | your players to have the emote picker and the nicer chat | nothing. Players install the mod and add your server with `/wc here` |
 | pictures, private messages, the server album | the hub |
 | music jams | the hub, with music turned on |
-| chat copied to and from Discord | the hub, plus a Discord bot token |
+| chat copied to and from Discord, and your Discord's emotes | the hub, plus a Discord bot token ([how](discord.md)) |
 
 ## What you need before starting
 
@@ -162,6 +155,7 @@ The hub keeps three folders and keeps them inside a ceiling by itself:
 | pictures (`media`) | 1 GB | deleted after 7 days |
 | songs (`music`) | 2 GB | oldest *unplayed* first, so popular songs survive |
 | emotes | 256 MB | kept |
+| server album (`album`) | none | kept until somebody deletes the picture |
 
 `w4ve storage` shows how full each one is. Removing the piece never deletes
 this data.

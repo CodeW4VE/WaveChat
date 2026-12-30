@@ -3,7 +3,7 @@
 	"id": "wavechat",
 	"version": "${version}",
 	"name": "WaveChat",
-	"description": "A better Minecraft chat: images and animated GIFs render inline, plus the :emote: picker with a built-in emote pack (no resource pack needed) and optional Discord native emojis. Single jar, no extra dependencies.",
+	"description": "Pictures, replies, reactions, private messages, emotes and shared music in the Minecraft chat. Emotes come from the server you play on.",
 	"authors": [
 		"tvtvirus"
 	],

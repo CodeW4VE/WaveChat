@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.1.1
+
+- Fixed: some GIFs from Discord (one shared from Twitter/X, for example) showed "Image failed. Click to open it" even though they open fine in a browser. They carry one stray byte that WaveChat did not forgive.
+- For server owners, with WaveChat Server 1.1.1: the **server album** works on your own hub too. Before, the **A** button there sent the picture to the public chat instead. Operators can delete any picture.
+- New guide page: connect your Discord, bring its emotes, and choose who can send pictures and where.
+
 ## 5.1.0
 
 - **Chat survives /server.** Moving between servers of a network (Velocity's `/server`) used to wipe the whole chat. It stays now, like it does when you only change dimension. Settings > Chat > **Keep chat on /server** (on by default) if you prefer the old way.

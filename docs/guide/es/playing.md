@@ -8,7 +8,8 @@ mensajes, música) solo aparecen donde el hub las ofrece.
 ## Instalarlo
 
 1. Instala [Fabric Loader](https://fabricmc.net/use/) para tu versión de
-   Minecraft (de 1.21 a 1.21.11).
+   Minecraft (1.21, 1.21.1, 1.21.4, 1.21.6 a 1.21.8, 1.21.10 o
+   1.21.11).
 2. Pon [Fabric API](https://modrinth.com/mod/fabric-api) y el jar de WaveChat
    de tu versión en `.minecraft/mods`.
 3. Abre el juego. Escribe `/wc` en el chat: si se abre la pantalla de

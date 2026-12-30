@@ -48,7 +48,9 @@ hace una sola cosa: le dice al juego de cada jugador dónde está tu hub.
    problema que resolvió cada detalle raro.
 3. [Usar WaveChat](playing.md): cada función, según lo que quieras hacer.
 4. [Montarlo en tu server](run-your-own.md): el hub, paso a paso.
-5. [Cuando algo falla](troubleshooting.md): los problemas según lo que ves.
+5. [Conectar tu Discord](discord.md): el bot, tus emotes y quién puede mandar
+   fotos y a dónde.
+6. [Cuando algo falla](troubleshooting.md): los problemas según lo que ves.
 
 Las preguntas y los bugs van al [Discord de MineWave](https://discord.gg/keyy8As).
 Para un bug, incluye el código que te muestra WaveChat (más sobre eso en
