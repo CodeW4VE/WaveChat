@@ -10,7 +10,7 @@ A client mod that adds emotes, pictures, replies, private messages and shared mu
 
 *A picture inside the chat, and a reply with right click.*
 
-[Guide](https://docs.w4ve.xyz/guide/wavechat/) · [Español](README_es.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/keyy8As)
+[Trailer](https://youtu.be/XGDlrXtEGco) · [Guide](https://docs.w4ve.xyz/guide/wavechat/) · [Español](README_es.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/keyy8As)
 
 ## Features
 

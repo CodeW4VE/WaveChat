@@ -10,7 +10,7 @@ Un mod de cliente que agrega emotes, fotos, respuestas, mensajes privados y mús
 
 *Una foto dentro del chat y una respuesta con clic derecho.*
 
-[Guía](https://docs.w4ve.xyz/es/guide/wavechat/) · [English](README.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/keyy8As)
+[Tráiler](https://youtu.be/XGDlrXtEGco) · [Guía](https://docs.w4ve.xyz/es/guide/wavechat/) · [English](README.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/keyy8As)
 
 ## Funciones
 
